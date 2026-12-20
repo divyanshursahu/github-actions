@@ -8,3 +8,12 @@ jobs:
         steps:
             - name: first step
               run: echo "MY First WF"
+            
+            - name: Checkout Repo
+              uses: actions/checkout@v7.0.1
+            
+            - name: Print files
+              run: ls -l
+              
+            - name: print readme
+              run: cat Readme.md
