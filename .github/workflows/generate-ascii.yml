@@ -10,18 +10,25 @@ jobs:
         steps:
         - name: Checkout
           uses: actions/checkout@v7.0.1
+        
+        - name: list files
+          run: ls -lrta
+        
+        - name: Run ascii Art script
+          run: ./ascii-script.sh 
+        
 
-        - name: Install Cowsay Program
-          run: sudo apt-get install cowsay -y
+        # - name: Install Cowsay Program
+        #   run: sudo apt-get install cowsay -y
         
-        - name: Execute Cowsay CMD
-          run: cowsay -f dragon "Run for cover, I am a DRAGON....RAWR" >> dragon.txt
+        # - name: Execute Cowsay CMD
+        #   run: cowsay -f dragon "Run for cover, I am a DRAGON....RAWR" >> dragon.txt
         
-        - name: Test File exists
-          run: grep -i "dragon" dragon.txt
+        # - name: Test File exists
+        #   run: grep -i "dragon" dragon.txt
         
-        - name: Read file
-          run: cat dragon.txt
+        # - name: Read file
+        #   run: cat dragon.txt
         
-        - name: List Repo files
-          run: ls -ltra
+        # - name: List Repo files
+        #   run: ls -ltra
